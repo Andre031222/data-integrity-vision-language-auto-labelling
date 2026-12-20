@@ -11,8 +11,8 @@ licence, label format, exact duplicates, near-duplicates and content.
 [![Live demo](https://img.shields.io/badge/demo-paqocha.ginit.dev-0f2444?style=flat-square)](https://paqocha.ginit.dev)
 
 Companion code for the manuscript *Near-Duplicate Leakage and Auto-Label Reliability in Image
-Datasets Assembled From Public Sources: An Audited Benchmark for Alpaca Detection* (under review
-at *IEEE Access*, manuscript Access-2026-54931). The manuscript itself is not mirrored here.
+Datasets Assembled From Public Sources: An Audited Benchmark for Alpaca Detection* (accepted for
+publication in *IEEE Access*, manuscript Access-2026-61658). The manuscript itself is not mirrored here.
 
 ## Summary
 
@@ -42,12 +42,12 @@ training set alone.
 | Stage | Train | Test | mAP@0.5 | mAP@0.5:0.95 |
 |---|:---:|:---:|:---:|:---:|
 | 1. Raw | 2393 | 513 | 0.941 ± 0.003 | 0.838 |
-| 2. + exact deduplication | 1664 | 358 | 0.915 ± 0.004 | 0.761 |
+| 2. + exact deduplication | 1664 | 358 | 0.915 ± 0.005 | 0.761 |
 | 3. + source and content filters | 1022 | 220 | 0.898 ± 0.002 | 0.801 |
-| 4. + perceptual hash | 1022 | 224 | 0.877 ± 0.003 | 0.711 |
-| 5. + dihedral-invariant hash | 1023 | 228 | 0.822 ± 0.017 | 0.603 |
-| **6. + source-photo identifier (released)** | 1035 | 211 | **0.852 ± 0.016** | **0.636** |
-| 1. Raw, training cut to 1035 | 1035 | 513 | 0.895 ± 0.004 | 0.751 |
+| 4. + perceptual hash | 1022 | 224 | 0.877 ± 0.004 | 0.711 |
+| 5. + dihedral-invariant hash | 1023 | 228 | 0.822 ± 0.021 | 0.603 |
+| **6. + source-photo identifier (released)** | 1035 | 211 | **0.852 ± 0.019** | **0.636** |
+| 1. Raw, training cut to 1035 | 1035 | 513 | 0.895 ± 0.005 | 0.751 |
 | 2. Dedup., training cut to 1035 | 1035 | 358 | 0.883 ± 0.002 | 0.718 |
 
 Three training seeds per row. Over five random splits, stages 3, 4 and 5 keep their order in
@@ -65,10 +65,10 @@ Kaggle compilation of IDRiD, ODIR and HRF images).
 
 <p align="center"><img src="docs/figures/fig_transfer.png" width="94%" alt="Two-stage classifier and label check"></p>
 
-The classifier recovers the auto-labels above chance (AUC-ROC 0.654 ± 0.054 over ten seeds on
-one split; 0.741 ± 0.049 over ten splits), but crop size alone predicts the same labels with an
-AUC of 0.77. Three authors then rated all 462 crops blind to the labels: a majority found 92.4% of them not assessable (Fleiss' κ = 0.39), and of the 91 crops
-labelled anomalous only 2 show a visible sign. No crop below 32 px was assessable, and the
+With splits grouped by source photograph, the classifier recovers the auto-labels above chance
+(AUC-ROC 0.688 ± 0.047 over ten seeds on one split; 0.712 ± 0.090 over ten splits), but crop size
+alone reaches 0.796 and 0.738 on the same test crops. Three authors then rated all 462 crops blind to the labels: a majority found 92.4% of them not assessable (Fleiss' κ = 0.39), and of the 91 crops
+labelled anomalous only 2 show a visible sign. No crop below 32 px was judged assessable by a majority of the raters, and the
 largest crops do not frame an eye at all. The score measures agreement with the labeller, not
 ocular pathology. Per-crop labels and ratings are in `outputs/figures/v31/ocular/`.
 
