@@ -4,15 +4,16 @@ Code, audit tools and results for an openly licensed detection benchmark of alpa
 South American camelids, assembled from public Roboflow Universe projects and audited for
 licence, label format, exact duplicates, near-duplicates and content.
 
+[![Article: IEEE Access](https://img.shields.io/badge/article-10.1109%2FACCESS.2026.3767067-00629b?style=flat-square)](https://doi.org/10.1109/ACCESS.2026.3767067)
 [![DOI](https://img.shields.io/badge/dataset_DOI-10.5281%2Fzenodo.23579349-1d4ed8?style=flat-square)](https://doi.org/10.5281/zenodo.23579349)
 [![License: MIT](https://img.shields.io/badge/code-MIT-15803d?style=flat-square)](LICENSE)
 [![Dataset: CC BY 4.0](https://img.shields.io/badge/dataset-CC_BY_4.0-1d4ed8?style=flat-square)](#data)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square)](https://www.python.org/)
 [![Live demo](https://img.shields.io/badge/demo-paqocha.ginit.dev-0f2444?style=flat-square)](https://paqocha.ginit.dev)
 
-Companion code for the manuscript *Near-Duplicate Leakage and Auto-Label Reliability in Image
-Datasets Assembled From Public Sources: An Audited Benchmark for Alpaca Detection* (accepted for
-publication in *IEEE Access*, manuscript Access-2026-61658). The manuscript itself is not mirrored here.
+Companion code for the article *Near-Duplicate Leakage and Auto-Label Reliability in Image
+Datasets Assembled From Public Sources: An Audited Benchmark for Alpaca Detection*, published in
+*IEEE Access* (2026), doi:[10.1109/ACCESS.2026.3767067](https://doi.org/10.1109/ACCESS.2026.3767067). The article itself is not mirrored here.
 
 ## Summary
 
@@ -145,18 +146,35 @@ All reported numbers are collected in `outputs/figures/v31/summary.json`. Run th
 
 ## Demo
 
-`demo/` holds the public detection demo cited in the manuscript (https://paqocha.ginit.dev): a
+`demo/` holds the public detection demo cited in the article (https://paqocha.ginit.dev): a
 single page that runs the detector on an uploaded photograph. It serves the detector trained on
 release v3.0 and does not deploy the ocular classifier. See [`demo/README.md`](demo/README.md).
 
 ## Authors
 
 John J. Hopfield Research Seedbed, Faculty of Statistical and Informatics Engineering (FINESI),
-Universidad Nacional del Altiplano, Puno, Peru. In the order of the manuscript: Dina Maribel
+Universidad Nacional del Altiplano, Puno, Peru. In the order of the article: Dina Maribel
 Yana-Yucra, Richar Andre Vilca-Solorzano (corresponding), Leonid Aleman-Gonzales, Cristian Daniel
 Ccopa-Acero and Vladimiro Ibañez-Quispe.
 
 ## Citation
+
+Article:
+
+```bibtex
+@article{yanayucra2026nearduplicate,
+  title   = {Near-Duplicate Leakage and Auto-Label Reliability in Image Datasets Assembled
+             From Public Sources: An Audited Benchmark for Alpaca Detection},
+  author  = {Yana-Yucra, Dina Maribel and Vilca-Solorzano, Richar Andre and
+             Aleman-Gonzales, Leonid and Ccopa-Acero, Cristian Daniel and
+             Iba{\~n}ez-Quispe, Vladimiro},
+  journal = {IEEE Access},
+  year    = {2026},
+  doi     = {10.1109/ACCESS.2026.3767067}
+}
+```
+
+Dataset:
 
 ```bibtex
 @dataset{yanayucra2026alpacavision_v31,

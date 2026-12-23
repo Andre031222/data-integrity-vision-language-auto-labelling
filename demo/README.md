@@ -6,7 +6,7 @@ institutional UI, bilingual (EN/ES), light + dark themes. No login, no database.
 
 The ocular classifier is intentionally **not** served: it reproduces its vision-language
 auto-labels above chance, but crop size alone predicts those labels better and three blind
-raters judged 92% of the eye crops not assessable (see the manuscript). An **optional, experimental image
+raters judged 92% of the eye crops not assessable (see the article). An **optional, experimental image
 description** is produced by a **local** vision model via Ollama — the image never leaves the
 server, and it is clearly labelled as *not a veterinary diagnosis*.
 
