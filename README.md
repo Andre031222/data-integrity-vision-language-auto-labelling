@@ -13,7 +13,7 @@ licence, label format, exact duplicates, near-duplicates and content.
 
 Companion code for the article *Near-Duplicate Leakage and Auto-Label Reliability in Image
 Datasets Assembled From Public Sources: An Audited Benchmark for Alpaca Detection*, published in
-*IEEE Access* (2026), doi:[10.1109/ACCESS.2026.3767067](https://doi.org/10.1109/ACCESS.2026.3767067). The article itself is not mirrored here.
+*IEEE Access*, vol. 14 (2026), doi:[10.1109/ACCESS.2026.3767067](https://doi.org/10.1109/ACCESS.2026.3767067). The article itself is not mirrored here.
 
 ## Summary
 
@@ -169,6 +169,7 @@ Article:
              Aleman-Gonzales, Leonid and Ccopa-Acero, Cristian Daniel and
              Iba{\~n}ez-Quispe, Vladimiro},
   journal = {IEEE Access},
+  volume  = {14},
   year    = {2026},
   doi     = {10.1109/ACCESS.2026.3767067}
 }
